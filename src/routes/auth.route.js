@@ -1,11 +1,10 @@
 const express = require('express')
+const authController = require('../controllers/auth.controller')
 
 const routes = express.Router();
 
 
-routes.post('/register' , (req,res) =>{
-
-})
+routes.post('/register' , authController.registerUser )
 
 
 module.exports = routes;
